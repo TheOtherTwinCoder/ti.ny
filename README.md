@@ -1,2 +1,4 @@
 # ti.ny
-A YSWS for teens. Make a pocket gadget, a miniature mechanism or a 4 KB game, and get it back...tinier?
+Right now it's just the RSVP button :)
+
+We'll see how the concept goes!
